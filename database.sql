@@ -48,14 +48,6 @@ CREATE TABLE materi (
   FOREIGN KEY (id_guru) REFERENCES guruadmin(id_guru)
 );
 
-CREATE TABLE jadwal (
-  id_jadwal INT AUTO_INCREMENT PRIMARY KEY,
-  id_kelas INT,
-  hari VARCHAR(20) NOT NULL,
-  jam_mulai TIME NOT NULL,
-  jam_selesai TIME NOT NULL,
-  FOREIGN KEY (id_kelas) REFERENCES kelas(id_kelas)
-);
 CREATE TABLE kuis (
   id_kuis INT AUTO_INCREMENT PRIMARY KEY,
   judul VARCHAR(100) NOT NULL,
