@@ -79,3 +79,9 @@ CREATE TABLE diskusi (
   tanggal DATETIME DEFAULT CURRENT_TIMESTAMP,
   FOREIGN KEY (id_siswa) REFERENCES siswa(id_siswa)
 );
+CREATE TABLE pengumuman (
+  id_pengumuman INT AUTO_INCREMENT PRIMARY KEY,
+  judul VARCHAR(100),
+  pesan TEXT,
+  tanggal DATETIME DEFAULT CURRENT_TIMESTAMP
+);
